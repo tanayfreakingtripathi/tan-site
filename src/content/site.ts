@@ -307,3 +307,15 @@ export const tools: Tool[] = [
     tag: "Google Ads",
   },
 ];
+
+// Brands for the "Worked with" ribbon (CV roles and clients).
+export const brands = [
+  "Global Sports Group",
+  "Grover",
+  "Lingoda",
+  "Rocket Internet",
+  "Jumia",
+  "Advocado",
+  "Jurafuchs",
+  "Accenture",
+];

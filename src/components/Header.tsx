@@ -21,12 +21,12 @@ export function Header() {
               {n.label}
             </Link>
           ))}
-          <a
-            href={`mailto:${site.email}`}
+          <Link
+            href="/#contact"
             className="hidden rounded-full border border-line px-4 py-1.5 text-text transition-colors hover:border-violet sm:inline-block"
           >
             Contact
-          </a>
+          </Link>
         </nav>
       </div>
     </header>

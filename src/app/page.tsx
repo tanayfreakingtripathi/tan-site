@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { site, stats, expertise, projects, tools } from "@/content/site";
+import { site, stats, expertise, projects, tools, brands } from "@/content/site";
+import { LeadForm } from "@/components/LeadForm";
 import { Card, Eyebrow, ProjectCard, SectionTitle, ToolCard } from "@/components/ui";
 
 export default function Home() {
@@ -44,6 +45,20 @@ export default function Home() {
                 <p className="font-display text-3xl font-semibold">{s.value}</p>
                 <p className="mt-1 text-sm text-muted">{s.label}</p>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Worked with */}
+      <section className="border-b border-line">
+        <div className="mx-auto max-w-6xl px-5 py-10">
+          <p className="text-center font-mono text-xs uppercase tracking-[0.2em] text-muted">Brands I’ve worked with</p>
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-x-10 gap-y-4">
+            {brands.map((b) => (
+              <span key={b} className="font-display text-lg font-semibold tracking-tight text-text/50 transition-colors hover:text-text sm:text-xl">
+                {b}
+              </span>
             ))}
           </div>
         </div>
@@ -96,22 +111,23 @@ export default function Home() {
       </section>
 
       {/* Contact */}
-      <section className="mx-auto max-w-6xl px-5 pb-24">
-        <Card className="relative overflow-hidden p-10 sm:p-14">
+      <section id="contact" className="mx-auto max-w-6xl px-5 pb-24">
+        <Card className="relative overflow-hidden p-8 sm:p-12">
           <div className="pointer-events-none absolute -bottom-32 -right-20 h-80 w-80 rounded-full bg-cyan/15 blur-[100px]" />
-          <h2 className="relative max-w-2xl font-display text-3xl font-semibold tracking-tight sm:text-4xl">
-            Want to talk growth, tooling or AI in marketing?
-          </h2>
-          <p className="relative mt-3 max-w-xl text-muted">
-            I’m always happy to swap notes with other marketers and builders.
-          </p>
-          <div className="relative mt-7 flex flex-wrap gap-3">
-            <a href={`mailto:${site.email}`} className="rounded-full bg-text px-5 py-2.5 text-sm font-medium text-bg">
-              {site.email}
-            </a>
-            <a href={site.linkedin} className="rounded-full border border-line px-5 py-2.5 text-sm font-medium hover:border-violet">
-              LinkedIn
-            </a>
+          <div className="relative grid gap-10 lg:grid-cols-[1fr_1.4fr]">
+            <div>
+              <h2 className="font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+                Need a marketing leader?
+              </h2>
+              <p className="mt-3 text-muted">
+                Whether you need a fractional CMO, a growth audit or help setting up your marketing team, tell
+                me where you are and I’ll get back to you within two working days.
+              </p>
+              <a href={site.linkedin} className="mt-6 inline-block text-sm text-cyan hover:underline">
+                Or connect on LinkedIn →
+              </a>
+            </div>
+            <LeadForm />
           </div>
         </Card>
       </section>
