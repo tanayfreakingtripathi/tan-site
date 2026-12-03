@@ -1,69 +1,105 @@
-import Image from "next/image";
+import Link from "next/link";
+import { site, stats, expertise, projects, tools } from "@/content/site";
+import { Card, Eyebrow, ProjectCard, SectionTitle, ToolCard } from "@/components/ui";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
+    <>
+      {/* Hero */}
+      <section className="relative overflow-hidden border-b border-line">
+        <div className="grid-bg absolute inset-0" />
+        <div className="pointer-events-none absolute -top-40 right-0 h-[420px] w-[420px] rounded-full bg-violet/20 blur-[120px]" />
+        <div className="relative mx-auto max-w-6xl px-5 pb-20 pt-20 sm:pt-28">
+          <Eyebrow>{site.role} · {site.location}</Eyebrow>
+          <h1 className="mt-5 max-w-4xl font-display text-5xl font-semibold leading-[1.05] tracking-tight sm:text-7xl">
+            I grow businesses with paid media, <span className="accent-text">and build the tools</span> to do it faster.
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <p className="mt-6 max-w-2xl text-lg text-muted">{site.tagline}</p>
+          <div className="mt-9 flex flex-wrap gap-3">
+            <Link href="/tools" className="rounded-full bg-text px-5 py-2.5 text-sm font-medium text-bg transition-opacity hover:opacity-90">
+              Try the free tools
+            </Link>
+            <Link href="/work" className="rounded-full border border-line px-5 py-2.5 text-sm font-medium transition-colors hover:border-violet">
+              See my work
+            </Link>
+          </div>
+          <div className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-3">
+            {stats.map((s) => (
+              <div key={s.label} className="bg-bg/90 p-6">
+                <p className="font-display text-3xl font-semibold">{s.value}</p>
+                <p className="mt-1 text-sm text-muted">{s.label}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Expertise */}
+      <section className="mx-auto max-w-6xl px-5 py-24">
+        <SectionTitle eyebrow="What I do" title="Full-funnel growth, from the first click to the fifth purchase." />
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {expertise.map((e, i) => (
+            <Card key={e.title}>
+              <p className="font-mono text-xs text-muted">0{i + 1}</p>
+              <h3 className="mt-3 font-display text-lg font-semibold">{e.title}</h3>
+              <p className="mt-2 text-sm text-muted">{e.body}</p>
+            </Card>
+          ))}
+        </div>
+      </section>
+
+      {/* Work */}
+      <section className="border-y border-line bg-surface/40">
+        <div className="mx-auto max-w-6xl px-5 py-24">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <SectionTitle eyebrow="Selected work" title="Client accounts, products and automations." />
+            <Link href="/work" className="mb-10 text-sm text-cyan hover:underline">All projects →</Link>
+          </div>
+          <div className="grid gap-4 md:grid-cols-3">
+            {projects.slice(0, 3).map((p) => (
+              <ProjectCard key={p.slug} p={p} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Tools */}
+      <section className="mx-auto max-w-6xl px-5 py-24">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <SectionTitle
+            eyebrow="Free tools"
+            title="Tools I use every week. Free, no sign-up."
+            sub="Everything runs in your browser, except the AI generator, which calls a model on my server."
+          />
+          <Link href="/tools" className="mb-10 text-sm text-cyan hover:underline">All tools →</Link>
+        </div>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {tools.map((t) => (
+            <ToolCard key={t.slug} t={t} />
+          ))}
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section className="mx-auto max-w-6xl px-5 pb-24">
+        <Card className="relative overflow-hidden p-10 sm:p-14">
+          <div className="pointer-events-none absolute -bottom-32 -right-20 h-80 w-80 rounded-full bg-cyan/15 blur-[100px]" />
+          <h2 className="relative max-w-2xl font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+            Want to talk growth, tooling or AI in marketing?
+          </h2>
+          <p className="relative mt-3 max-w-xl text-muted">
+            I’m always happy to swap notes with other marketers and builders.
           </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+          <div className="relative mt-7 flex flex-wrap gap-3">
+            <a href={`mailto:${site.email}`} className="rounded-full bg-text px-5 py-2.5 text-sm font-medium text-bg">
+              {site.email}
+            </a>
+            <a href={site.linkedin} className="rounded-full border border-line px-5 py-2.5 text-sm font-medium hover:border-violet">
+              LinkedIn
+            </a>
+          </div>
+        </Card>
+      </section>
+    </>
   );
 }

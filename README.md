@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tan — personal site
 
-## Getting Started
+Next.js 16 + Tailwind 4. Portfolio, work, about, and free marketing tools.
 
-First, run the development server:
+## Run locally
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Edit content
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Almost everything lives in `src/content/site.ts`: name, links, stats, expertise,
+experience, projects and the tools list. Fill in the `TODO`s (domain, email, LinkedIn)
+and the Impressum in `src/app/impressum/page.tsx` before going live.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Free tools
 
-## Learn More
+| Tool | Path | Runs |
+|---|---|---|
+| AI ad copy generator | `/tools/ad-copy-generator` | Server (`/api/ad-copy`) |
+| ROAS & break-even | `/tools/roas-calculator` | Browser |
+| Budget pacing | `/tools/budget-pacing` | Browser |
+| UTM builder | `/tools/utm-builder` | Browser |
+| RSA length checker | `/tools/rsa-checker` | Browser |
+| AdSpy | external link | Your Hetzner app |
 
-To learn more about Next.js, take a look at the following resources:
+To add a tool: create `src/components/tools/MyTool.tsx` (client component),
+a page in `src/app/tools/my-tool/page.tsx` wrapped in `<ToolShell>`, and an entry in `tools` in `site.ts`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### AI generator env vars
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Copy `.env.example` to `.env.local`:
 
-## Deploy on Vercel
+- `ANTHROPIC_API_KEY` — required; without it the tool shows a friendly "not configured" message
+- `AD_COPY_MODEL` — optional, defaults to `claude-haiku-5-5`
+- `AD_COPY_RATE_LIMIT` — requests per IP per hour, default 8 (in-memory, per server instance)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Deploy
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Vercel:** push to GitHub → import the repo → add the env vars → add your domain.
+
+**Hetzner (alongside AdSpy):**
+```bash
+npm ci && npm run build
+PORT=3010 npm start      # run under systemd or pm2, put Caddy/Nginx in front
+```
