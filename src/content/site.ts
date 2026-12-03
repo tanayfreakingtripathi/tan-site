@@ -17,13 +17,13 @@ export const site = {
 export const stats = [
   { value: "10+ yrs", label: "leading marketing at Berlin scale-ups" },
   { value: "€1M/mo", label: "largest budget owned, plus €1M/yr in TV" },
-  { value: "8 people", label: "largest marketing team led" },
+  { value: "~40 people", label: "largest team led" },
 ]
 
 export const expertise = [
   {
     title: "Marketing leadership",
-    body: "Fractional CMO for scale-ups: strategy, budgets, org design and hiring. I’ve built and led teams of up to eight across performance, SEO, content and CRM.",
+    body: "Fractional CMO for scale-ups: strategy, budgets, org design and hiring. I’ve built and led teams of up to around 40 people across performance, SEO, content and CRM.",
   },
   {
     title: "Brand & TV",
