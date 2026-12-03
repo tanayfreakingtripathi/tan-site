@@ -326,11 +326,15 @@ export const tools: Tool[] = [
 // Brands for the "Worked with" ribbon (CV roles and clients).
 export const brands = [
   "Global Sports Group",
+  "Gorilla Sports",
+  "Maxxus",
   "Grover",
   "Lingoda",
   "Rocket Internet",
   "Jumia",
   "Advocado",
   "Jurafuchs",
+  "Beike",
+  "All Clean Revival",
   "Accenture",
 ];
