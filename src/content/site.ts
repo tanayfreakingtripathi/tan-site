@@ -264,6 +264,14 @@ export type Tool = {
 
 export const tools: Tool[] = [
   {
+    slug: "adspy",
+    title: "AdSpy",
+    blurb: "See what competitors run on Google and Meta, clustered by AI into insights and ready-to-test ad copy. Public beta.",
+    href: "https://adspy.167-233-111-164.sslip.io",
+    external: true,
+    tag: "App",
+  },
+  {
     slug: "ad-copy-generator",
     title: "AI ad copy generator",
     blurb: "15 headlines and 4 descriptions for a Google RSA, checked against character limits.",
@@ -297,13 +305,5 @@ export const tools: Tool[] = [
     blurb: "Paste headlines and descriptions, see limits, duplicates and gaps.",
     href: "/tools/rsa-checker",
     tag: "Google Ads",
-  },
-  {
-    slug: "adspy",
-    title: "AdSpy",
-    blurb: "Competitor ad intelligence for Google and Meta. Public beta.",
-    href: "https://adspy.167-233-111-164.sslip.io",
-    external: true,
-    tag: "App",
   },
 ];
