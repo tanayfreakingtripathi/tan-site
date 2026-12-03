@@ -11,7 +11,7 @@ export const site = {
   github: "https://github.com/tanayfreakingtripathi",
   year: 2026, // update yearly
   tagline:
-    "I’m Tanay, a fractional CMO in Berlin. For 10+ years I’ve led marketing teams and budgets at companies like Grover, Lingoda and Advocado. I help founders set the strategy, build the team and turn marketing spend into growth.",
+    "I’m Tanay, a fractional CMO in Berlin. For 10+ years I’ve led marketing teams and budgets at Rocket Internet and companies like Grover, Lingoda and Advocado. I help founders set the strategy, build the team and turn marketing spend into growth.",
 };
 
 export const stats = [
