@@ -60,7 +60,8 @@ export const experience: Role[] = [
     role: "Fractional CMO",
     period: "2023 – now",
     highlights: [
-      "Meta for Global Sports Group: +10% ROAS, €1M+ yearly media efficiency",
+      "Global Sports Group: led traditional channels, category management, design and content",
+      "Global Sports Group Meta: +10% ROAS, €1M+ yearly media efficiency",
       "Jurafuchs: −40% Meta CAC, +12% CTR, +20% organic ASO",
       "Built AdSpy, an LLM-powered competitor ad intelligence tool",
     ],
@@ -116,15 +117,16 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "global-sports-group",
-    title: "Scaling Meta efficiency for Global Sports Group",
-    kind: "Client work",
-    summary: "Hands-on Meta paid social for a global sports group, from creative testing to measurement.",
+    title: "Leading marketing at Global Sports Group",
+    kind: "Leadership",
+    summary: "Fractional CMO role spanning far more than performance: traditional channels, category management, design, content and creative production.",
     points: [
-      "+10% ROAS",
-      "Over €1M in yearly media efficiency gains",
+      "Led traditional marketing channels, category management, and the design and content teams",
+      "Ran creative and production work end to end, from idea to finished assets",
+      "Meta paid social: +10% ROAS and over €1M in yearly media efficiency",
       "Structured hook and communication testing, adapted for YouTube",
     ],
-    stack: ["Meta Ads", "Creative testing", "YouTube"],
+    stack: ["Team lead", "Creative production", "Category management", "Meta Ads"],
   },
   {
     slug: "jurafuchs",
