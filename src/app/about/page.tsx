@@ -9,8 +9,8 @@ export default function AboutPage() {
     <>
       <PageHeader
         eyebrow="About"
-        title="Engineer by training, marketer by trade."
-        sub={`I’m ${site.fullName}, a performance marketer based in ${site.location}.`}
+        title="Engineer by training, CMO by trade."
+        sub={`I’m ${site.fullName}, a fractional CMO and growth leader based in ${site.location}.`}
       />
       <section className="mx-auto grid max-w-6xl gap-12 px-5 py-16 lg:grid-cols-[1.1fr_1fr]">
         <div className="space-y-5 text-[17px] leading-relaxed text-muted">
@@ -28,15 +28,17 @@ export default function AboutPage() {
             at ESCP in Paris, I moved to Berlin and into marketing at Rocket Internet.
           </p>
           <p>
-            Since then I’ve run performance marketing for fast-growing companies: Head of Marketing
-            at Lingoda, Global Campaign Manager at Grover, Director of Growth at Advocado, and
-            co-founder of my own brand, Nuglow. I’ve managed budgets up to €1M a month, led teams of
-            up to eight, and cared a lot about measurement: brand-uplift studies, TV-to-digital
-            correlation and incrementality testing.
+            Since then I’ve led marketing at fast-growing companies. As Head of Marketing at Lingoda I
+            built an 8-person team. At Grover I ran global campaigns including €1M a year of TV,
+            and proved its effect with brand-uplift studies and my own TV-to-digital model. As
+            Director of Growth at Advocado I led performance, SEO, content and CRM, restructured the
+            whole website for search and grew the business 25% year on year. In between I co-founded
+            my own brand, Nuglow.
           </p>
           <p>
-            Through Linkjuiced I’ve helped scale-ups like Global Sports Group and Jurafuchs grow on
-            Meta and Google. In my spare time I build agentic AI tools for competitor research, ad
+            Today I work as a fractional CMO through Linkjuiced, helping scale-ups like Global Sports
+            Group and Jurafuchs set strategy, build teams and grow. I’m strongest with numbers, but my
+            job is the whole picture: brand, people, channels and measurement. In my spare time I build agentic AI tools for competitor research, ad
             copy, content and video. Some of them are on this site for you to use for free.
           </p>
           <p>

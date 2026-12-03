@@ -14,7 +14,7 @@ export default function Home() {
           <div>
           <Eyebrow>{site.role} · {site.location}</Eyebrow>
           <h1 className="mt-5 max-w-4xl font-display text-5xl font-semibold leading-[1.05] tracking-tight sm:text-7xl">
-            I grow businesses with paid media, <span className="accent-text">and build the tools</span> to do it faster.
+            I lead marketing that grows companies, <span className="accent-text">and build the tools</span> to do it faster.
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-muted">{site.tagline}</p>
           <div className="mt-9 flex flex-wrap gap-3">
@@ -51,7 +51,7 @@ export default function Home() {
 
       {/* Expertise */}
       <section className="mx-auto max-w-6xl px-5 py-24">
-        <SectionTitle eyebrow="What I do" title="Full-funnel growth, from the first click to the fifth purchase." />
+        <SectionTitle eyebrow="What I do" title="The whole marketing function, not just one channel." />
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {expertise.map((e, i) => (
             <Card key={e.title}>
@@ -67,11 +67,11 @@ export default function Home() {
       <section className="border-y border-line bg-surface/40">
         <div className="mx-auto max-w-6xl px-5 py-24">
           <div className="flex flex-wrap items-end justify-between gap-4">
-            <SectionTitle eyebrow="Selected work" title="Client accounts, products and automations." />
+            <SectionTitle eyebrow="Selected work" title="Teams I’ve led, brands I’ve built, results I’ve delivered." />
             <Link href="/work" className="mb-10 text-sm text-cyan hover:underline">All projects →</Link>
           </div>
           <div className="grid gap-4 md:grid-cols-3">
-            {projects.slice(0, 3).map((p) => (
+            {projects.slice(0, 6).map((p) => (
               <ProjectCard key={p.slug} p={p} />
             ))}
           </div>

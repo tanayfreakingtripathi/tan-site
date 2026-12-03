@@ -3,7 +3,7 @@
 export const site = {
   name: "Tanay",
   fullName: "Tanay Tripathi",
-  role: "Growth & Performance Marketing",
+  role: "Fractional CMO · Growth Leader",
   location: "Berlin",
   url: "https://tanay.click",
   email: "tanay.tripathi@hotmail.com",
@@ -11,39 +11,39 @@ export const site = {
   github: "https://github.com/tanayfreakingtripathi",
   year: 2026, // update yearly
   tagline:
-    "Performance marketer who builds his own tools. 10+ years across Google Ads, Meta Ads and full-funnel growth, now with agentic AI in the loop.",
+    "Fractional CMO at Linkjuiced. 10+ years leading marketing for Berlin scale-ups: strategy, teams, brand and TV, performance, SEO and CRM, plus the AI tools to move faster.",
 };
 
 export const stats = [
-  { value: "10+ yrs", label: "performance marketing in Berlin" },
-  { value: "€1M+", label: "yearly media efficiency unlocked for one client" },
-  { value: "−40%", label: "Meta CAC for a legal-tech app" },
+  { value: "10+ yrs", label: "leading marketing at Berlin scale-ups" },
+  { value: "€1M/mo", label: "largest budget owned, plus €1M/yr in TV" },
+  { value: "8 people", label: "largest marketing team led" },
 ]
 
 export const expertise = [
   {
-    title: "Paid search",
-    body: "Google Ads account builds from zero, Smart Bidding, search-term hygiene, RSA testing and geo strategy.",
+    title: "Marketing leadership",
+    body: "Fractional CMO for scale-ups: strategy, budgets, org design and hiring. I’ve built and led teams of up to eight across performance, SEO, content and CRM.",
   },
   {
-    title: "Paid social",
-    body: "Meta Ads structure, creative testing frameworks and full-funnel prospecting-to-retention setups.",
+    title: "Brand & TV",
+    body: "€1M/year TV budgets, work with creative agencies, brand-uplift studies with Latana and my own method for linking TV to online performance.",
   },
   {
-    title: "Measurement",
-    body: "GTM and GA4 conversion architecture, server-side and AJAX form tracking, attribution that a CFO trusts.",
+    title: "Performance marketing",
+    body: "Meta, Google, TikTok, LinkedIn and affiliate, with structured creative and hook testing and budgets up to €1M a month.",
   },
   {
-    title: "Lifecycle",
-    body: "Automated email, WhatsApp and SMS flows built in-house instead of renting an expensive platform.",
+    title: "SEO & content",
+    body: "Led an SEO team and restructured an entire website for search, with SEO built into the product roadmap together with engineering.",
   },
   {
-    title: "Agentic AI",
-    body: "Multi-agent pipelines for research, ad copy, content and video, running on my own infrastructure.",
+    title: "Measurement & CRM",
+    body: "GDPR-compliant tracking, Segment and Snowflake attribution, incrementality tests, and lifecycle CRM in HubSpot and Klaviyo.",
   },
   {
-    title: "Growth strategy",
-    body: "Channel mix, budget allocation and experimentation roadmaps for scale-ups and subscription businesses.",
+    title: "AI & automation",
+    body: "Agentic AI workflows for research, ad copy, content and video, running on my own infrastructure.",
   },
 ];
 
@@ -57,7 +57,7 @@ export const experience: Role[] = [
   },
   {
     org: "Linkjuiced, Berlin",
-    role: "Growth Marketing Consultant",
+    role: "Fractional CMO",
     period: "2023 – now",
     highlights: [
       "Meta for Global Sports Group: +10% ROAS, €1M+ yearly media efficiency",
@@ -69,7 +69,7 @@ export const experience: Role[] = [
     org: "Advocado, Berlin",
     role: "Director of Growth",
     period: "2021 – 2023",
-    highlights: ["Led a 5-person growth team to +25% YoY", "Owned paid, CRM (HubSpot), SEO and GDPR-compliant tracking"],
+    highlights: ["Led a 5-person growth team, incl. SEO and content, to +25% YoY", "Restructured the whole website for SEO with engineering", "Owned paid, CRM (HubSpot) and GDPR-compliant tracking"],
   },
   {
     org: "Nuglow, Berlin",
@@ -81,7 +81,7 @@ export const experience: Role[] = [
     org: "Grover (Rocket Internet)",
     role: "Global Campaign Manager",
     period: "2018 – 2019",
-    highlights: ["€250k/month omnichannel budget plus €1M/year TV", "Segment → Snowflake tracking for attribution"],
+    highlights: ["Owned €1M/year TV, producing spots with creative agencies", "€250k/month omnichannel budget across regions", "Measured brand impact with Latana and TV-to-Meta correlation"],
   },
   {
     org: "Lingoda (Rocket Internet)",
@@ -106,7 +106,7 @@ export const experience: Role[] = [
 export type Project = {
   slug: string;
   title: string;
-  kind: "Client work" | "Product" | "Automation" | "Open source";
+  kind: "Client work" | "Leadership" | "Brand & TV" | "Product" | "Automation" | "Open source";
   summary: string;
   points: string[];
   stack: string[];
@@ -133,6 +133,44 @@ export const projects: Project[] = [
     summary: "Paid social and app store growth for a legal-education app.",
     points: ["−40% Meta CAC", "+12% CTR", "+20% organic app store visibility (ASO)"],
     stack: ["Meta Ads", "ASO", "Creators"],
+  },
+  {
+    slug: "advocado",
+    title: "Leading growth at Advocado",
+    kind: "Leadership",
+    summary: "Director of Growth for a legal-tech scale-up, owning marketing end to end and reporting to leadership.",
+    points: [
+      "Led a 5-person team across performance, SEO, content and CRM",
+      "+25% year-on-year growth from paid, owned and earned working together",
+      "Restructured the whole website for SEO and built it into the product roadmap",
+      "Rebuilt the channel mix and GDPR-compliant tracking (Cookiebot, GTM)",
+    ],
+    stack: ["Team lead", "SEO", "HubSpot", "Meta · SEA · LinkedIn"],
+  },
+  {
+    slug: "grover-tv",
+    title: "TV and brand at Grover",
+    kind: "Brand & TV",
+    summary: "Global campaigns for a Rocket Internet scale-up, from TV production to proving its effect online.",
+    points: [
+      "Owned a €1M/year TV budget and produced spots with creative agencies",
+      "Measured brand lift with Latana surveys",
+      "Built my own method correlating TV and Meta performance to isolate brand effect",
+      "€250k/month omnichannel budget; +6% month-on-month growth",
+    ],
+    stack: ["TV", "Brand", "Latana", "Segment · Snowflake"],
+  },
+  {
+    slug: "lingoda",
+    title: "Head of Marketing at Lingoda",
+    kind: "Leadership",
+    summary: "Built and led the marketing team of a fast-growing online language school.",
+    points: [
+      "Led an 8-person team and a €150k/month acquisition budget",
+      "Created the Lingoda Language Marathon: +25% revenue month-on-month",
+      "Set up the team structure, reporting and test-and-learn model",
+    ],
+    stack: ["Team lead", "Campaigns", "Paid acquisition"],
   },
   {
     slug: "adspy",
