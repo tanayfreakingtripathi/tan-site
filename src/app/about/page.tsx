@@ -10,35 +10,50 @@ export default function AboutPage() {
       <PageHeader
         eyebrow="About"
         title="Engineer by training, marketer by trade."
-        sub={`I'm ${site.name}, a growth and performance marketer based in ${site.location}.`}
+        sub={`I’m ${site.fullName}, a performance marketer based in ${site.location}.`}
       />
-      <section className="mx-auto grid max-w-6xl gap-12 px-5 py-16 lg:grid-cols-[1.2fr_1fr]">
+      <section className="mx-auto grid max-w-6xl gap-12 px-5 py-16 lg:grid-cols-[1.1fr_1fr]">
         <div className="space-y-5 text-[17px] leading-relaxed text-muted">
           <p>
-            I started out writing code at Accenture in Mumbai, working on Siebel CRM and Ab Initio data
-            pipelines. That habit of building things never left, even after I moved into marketing.
+            I studied mechanical engineering at NIT Calicut and started my career writing code at
+            Accenture in Mumbai, on Siebel CRM and Ab Initio data pipelines. After a business degree
+            at ESCP in Paris, I moved to Berlin and into marketing at Rocket Internet.
           </p>
           <p>
-            Over the last decade I’ve run performance marketing for subscription and e-commerce
-            businesses in Berlin, including Grover, Lingoda and companies in the Rocket Internet
-            ecosystem. My focus is Google Ads, Meta Ads and the measurement underneath them.
+            Since then I’ve run performance marketing for fast-growing companies: Head of Marketing
+            at Lingoda, Global Campaign Manager at Grover, Director of Growth at Advocado, and
+            co-founder of my own brand, Nuglow. I’ve managed budgets up to €1M a month, led teams of
+            up to eight, and cared a lot about measurement: brand-uplift studies, TV-to-digital
+            correlation and incrementality testing.
           </p>
           <p>
-            These days I spend my spare time building agentic AI tools: competitor research, ad copy,
-            content and video pipelines running on my own server. Some of them are on this site for you
-            to use for free.
+            Through Linkjuiced I’ve helped scale-ups like Global Sports Group and Jurafuchs grow on
+            Meta and Google. In my spare time I build agentic AI tools for competitor research, ad
+            copy, content and video. Some of them are on this site for you to use for free.
           </p>
-          <p>I work in English and German (C1).</p>
+          <p>
+            I work in English and German (C1). Away from the screen: badminton, chess and a stack of
+            non-fiction. I also make videos about applied AI on YouTube as @myscura.
+          </p>
         </div>
         <Card>
           <h2 className="font-display text-lg font-semibold">Experience</h2>
-          <ol className="mt-5 space-y-5">
+          <ol className="mt-5 space-y-6">
             {experience.map((x) => (
               <li key={x.org} className="relative border-l border-line pl-5">
                 <span className="absolute -left-[4.5px] top-1.5 h-2 w-2 rounded-full bg-violet" />
-                <p className="font-medium">{x.org}</p>
-                <p className="text-sm text-muted">{x.role}</p>
-                {x.period && <p className="mt-0.5 font-mono text-xs text-muted">{x.period}</p>}
+                <div className="flex flex-wrap items-baseline justify-between gap-x-3">
+                  <p className="font-medium">{x.role}</p>
+                  <p className="font-mono text-xs text-muted">{x.period}</p>
+                </div>
+                <p className="text-sm text-cyan">{x.org}</p>
+                {x.highlights && (
+                  <ul className="mt-2 space-y-1 text-sm text-muted">
+                    {x.highlights.map((h) => (
+                      <li key={h}>· {h}</li>
+                    ))}
+                  </ul>
+                )}
               </li>
             ))}
           </ol>

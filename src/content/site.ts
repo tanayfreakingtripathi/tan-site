@@ -1,12 +1,12 @@
 // All site copy lives here. Edit this file to change text, links and projects.
 
 export const site = {
-  name: "Tan",
-  fullName: "Tanay Tripathi", // TODO: confirm how you want your name shown
+  name: "Tanay",
+  fullName: "Tanay Tripathi",
   role: "Growth & Performance Marketing",
   location: "Berlin",
-  url: "https://example.com", // TODO: your domain
-  email: "hello@example.com", // TODO
+  url: "https://tanay.click",
+  email: "tanay.tripathi@hotmail.com",
   linkedin: "https://www.linkedin.com/in/your-handle", // TODO
   github: "https://github.com/tanayfreakingtripathi",
   year: 2026, // update yearly
@@ -15,10 +15,10 @@ export const site = {
 };
 
 export const stats = [
-  { value: "10+", label: "years in growth & performance" },
-  { value: "Google · Meta", label: "paid channels, end to end" },
-  { value: "Eng → Mktg", label: "software engineer turned marketer" },
-];
+  { value: "10+ yrs", label: "performance marketing in Berlin" },
+  { value: "€1M+", label: "yearly media efficiency unlocked for one client" },
+  { value: "−40%", label: "Meta CAC for a legal-tech app" },
+]
 
 export const expertise = [
   {
@@ -47,18 +47,61 @@ export const expertise = [
   },
 ];
 
-export const experience = [
+export type Role = { org: string; role: string; period: string; highlights?: string[] };
+
+export const experience: Role[] = [
   {
-    org: "Health-tech, Berlin",
+    org: "Health-tech scale-up, Berlin",
     role: "Sr. Performance Marketing Manager",
     period: "2026 – now",
   },
-  { org: "Linkjuiced", role: "Independent growth consultancy", period: "Ongoing" },
-  { org: "Grover", role: "Performance marketing", period: "" },
-  { org: "Lingoda", role: "Performance marketing", period: "" },
-  { org: "Rocket Internet ecosystem", role: "Growth & digital marketing", period: "" },
-  { org: "Accenture, Mumbai", role: "Software engineer · Siebel CRM, Ab Initio", period: "" },
-];
+  {
+    org: "Linkjuiced, Berlin",
+    role: "Growth Marketing Consultant",
+    period: "2023 – now",
+    highlights: [
+      "Meta for Global Sports Group: +10% ROAS, €1M+ yearly media efficiency",
+      "Jurafuchs: −40% Meta CAC, +12% CTR, +20% organic ASO",
+      "Built AdSpy, an LLM-powered competitor ad intelligence tool",
+    ],
+  },
+  {
+    org: "Advocado, Berlin",
+    role: "Director of Growth",
+    period: "2021 – 2023",
+    highlights: ["Led a 5-person growth team to +25% YoY", "Owned paid, CRM (HubSpot), SEO and GDPR-compliant tracking"],
+  },
+  {
+    org: "Nuglow, Berlin",
+    role: "Co-founder & Managing Director",
+    period: "2019 – 2021",
+    highlights: ["Built go-to-market, website, PR and retail partnerships from zero"],
+  },
+  {
+    org: "Grover (Rocket Internet)",
+    role: "Global Campaign Manager",
+    period: "2018 – 2019",
+    highlights: ["€250k/month omnichannel budget plus €1M/year TV", "Segment → Snowflake tracking for attribution"],
+  },
+  {
+    org: "Lingoda (Rocket Internet)",
+    role: "Head of Marketing",
+    period: "2016 – 2018",
+    highlights: ["Led an 8-person team and €150k/month acquisition budget", "Language Marathon campaign: +25% MoM revenue"],
+  },
+  {
+    org: "Rocket Internet",
+    role: "Senior Marketing Analyst",
+    period: "2014 – 2016",
+    highlights: ["Managed €1M/month performance budget for Jumia"],
+  },
+  {
+    org: "Accenture, Mumbai",
+    role: "Associate Software Engineer",
+    period: "2011 – 2013",
+    highlights: ["Siebel CRM and Ab Initio ETL"],
+  },
+]
 
 export type Project = {
   slug: string;
@@ -71,6 +114,26 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    slug: "global-sports-group",
+    title: "Scaling Meta efficiency for Global Sports Group",
+    kind: "Client work",
+    summary: "Hands-on Meta paid social for a global sports group, from creative testing to measurement.",
+    points: [
+      "+10% ROAS",
+      "Over €1M in yearly media efficiency gains",
+      "Structured hook and communication testing, adapted for YouTube",
+    ],
+    stack: ["Meta Ads", "Creative testing", "YouTube"],
+  },
+  {
+    slug: "jurafuchs",
+    title: "Cutting acquisition cost for Jurafuchs",
+    kind: "Client work",
+    summary: "Paid social and app store growth for a legal-education app.",
+    points: ["−40% Meta CAC", "+12% CTR", "+20% organic app store visibility (ASO)"],
+    stack: ["Meta Ads", "ASO", "Creators"],
+  },
   {
     slug: "adspy",
     title: "AdSpy: competitor ad intelligence",
