@@ -14,6 +14,14 @@ export default function AboutPage() {
       />
       <section className="mx-auto grid max-w-6xl gap-12 px-5 py-16 lg:grid-cols-[1.1fr_1fr]">
         <div className="space-y-5 text-[17px] leading-relaxed text-muted">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/tanay.jpg"
+            alt={site.fullName}
+            width={400}
+            height={400}
+            className="mb-8 h-40 w-40 rounded-3xl border border-line object-cover"
+          />
           <p>
             I studied mechanical engineering at NIT Calicut and started my career writing code at
             Accenture in Mumbai, on Siebel CRM and Ab Initio data pipelines. After a business degree

@@ -10,6 +10,8 @@ export default function Home() {
         <div className="grid-bg absolute inset-0" />
         <div className="pointer-events-none absolute -top-40 right-0 h-[420px] w-[420px] rounded-full bg-violet/20 blur-[120px]" />
         <div className="relative mx-auto max-w-6xl px-5 pb-20 pt-20 sm:pt-28">
+          <div className="grid items-center gap-10 lg:grid-cols-[1fr_auto]">
+          <div>
           <Eyebrow>{site.role} · {site.location}</Eyebrow>
           <h1 className="mt-5 max-w-4xl font-display text-5xl font-semibold leading-[1.05] tracking-tight sm:text-7xl">
             I grow businesses with paid media, <span className="accent-text">and build the tools</span> to do it faster.
@@ -22,6 +24,19 @@ export default function Home() {
             <Link href="/work" className="rounded-full border border-line px-5 py-2.5 text-sm font-medium transition-colors hover:border-violet">
               See my work
             </Link>
+          </div>
+          </div>
+          <div className="relative mx-auto w-56 sm:w-64 lg:w-72">
+            <div className="absolute -inset-1 rounded-[2rem] bg-gradient-to-br from-violet to-cyan opacity-60 blur-md" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/tanay.jpg"
+              alt={site.fullName}
+              width={400}
+              height={400}
+              className="relative aspect-square w-full rounded-[2rem] border border-line object-cover"
+            />
+          </div>
           </div>
           <div className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-3">
             {stats.map((s) => (
