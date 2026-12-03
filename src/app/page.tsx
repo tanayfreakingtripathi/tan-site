@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { site, stats, expertise, projects, tools, brands } from "@/content/site";
+import { site, stats, expertise, projects, tools, brands, audiences } from "@/content/site";
 import { LeadForm } from "@/components/LeadForm";
 import { Card, Eyebrow, ProjectCard, SectionTitle, ToolCard } from "@/components/ui";
 
@@ -15,12 +15,12 @@ export default function Home() {
           <div>
           <Eyebrow>{site.role} · {site.location}</Eyebrow>
           <h1 className="mt-5 max-w-4xl font-display text-5xl font-semibold leading-[1.05] tracking-tight sm:text-7xl">
-            I lead marketing that grows companies, <span className="accent-text">and build the tools</span> to do it faster.
+            Senior marketing leadership, <span className="accent-text">without hiring a full-time CMO.</span>
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-muted">{site.tagline}</p>
           <div className="mt-9 flex flex-wrap gap-3">
-            <Link href="/tools" className="rounded-full bg-text px-5 py-2.5 text-sm font-medium text-bg transition-opacity hover:opacity-90">
-              Try the free tools
+            <Link href="/#contact" className="rounded-full bg-text px-5 py-2.5 text-sm font-medium text-bg transition-opacity hover:opacity-90">
+              Book an intro call
             </Link>
             <Link href="/work" className="rounded-full border border-line px-5 py-2.5 text-sm font-medium transition-colors hover:border-violet">
               See my work
@@ -52,11 +52,17 @@ export default function Home() {
 
       {/* Worked with */}
       <section className="border-b border-line">
-        <div className="mx-auto max-w-6xl px-5 py-10">
+        <div className="mx-auto max-w-6xl px-5 pt-10 pb-6">
           <p className="text-center font-mono text-xs uppercase tracking-[0.2em] text-muted">Brands I’ve worked with</p>
-          <div className="mt-6 flex flex-wrap items-center justify-center gap-x-10 gap-y-4">
-            {brands.map((b) => (
-              <span key={b} className="font-display text-lg font-semibold tracking-tight text-text/50 transition-colors hover:text-text sm:text-xl">
+        </div>
+        <div className="marquee group relative overflow-hidden pb-10">
+          <div className="marquee-track flex w-max gap-14 pr-14 group-hover:[animation-play-state:paused]">
+            {[...brands, ...brands].map((b, i) => (
+              <span
+                key={i}
+                aria-hidden={i >= brands.length}
+                className="whitespace-nowrap font-display text-xl font-semibold tracking-tight text-text/45 transition-colors hover:text-text sm:text-2xl"
+              >
                 {b}
               </span>
             ))}
@@ -64,9 +70,26 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Who I help */}
+      <section className="mx-auto max-w-6xl px-5 pt-24">
+        <SectionTitle
+          eyebrow="Who I help"
+          title="For founders and leadership teams who need marketing to deliver."
+          sub="You don’t need to know the jargon. You need someone who has done this before and can own it."
+        />
+        <div className="grid gap-4 md:grid-cols-3">
+          {audiences.map((a) => (
+            <Card key={a.title}>
+              <h3 className="font-display text-lg font-semibold">{a.title}</h3>
+              <p className="mt-2 text-sm text-muted">{a.body}</p>
+            </Card>
+          ))}
+        </div>
+      </section>
+
       {/* Expertise */}
       <section className="mx-auto max-w-6xl px-5 py-24">
-        <SectionTitle eyebrow="What I do" title="The whole marketing function, not just one channel." />
+        <SectionTitle eyebrow="What I do" title="What I take off your plate." />
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {expertise.map((e, i) => (
             <Card key={e.title}>
@@ -99,7 +122,7 @@ export default function Home() {
           <SectionTitle
             eyebrow="Free tools"
             title="Tools I use every week. Free, no sign-up."
-            sub="Everything runs in your browser, except the AI generator, which calls a model on my server."
+            sub="Small things I built for my own work. Free to use, no sign-up."
           />
           <Link href="/tools" className="mb-10 text-sm text-cyan hover:underline">All tools →</Link>
         </div>

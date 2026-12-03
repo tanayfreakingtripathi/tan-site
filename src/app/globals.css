@@ -77,3 +77,18 @@ body {
   color: var(--muted);
   margin-bottom: 0.35rem;
 }
+
+/* Brand marquee: scrolls right-to-left, pauses on hover, stops for reduced motion */
+.marquee {
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+.marquee-track {
+  animation: marquee 35s linear infinite;
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; }
+}

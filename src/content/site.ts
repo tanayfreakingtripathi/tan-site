@@ -11,39 +11,54 @@ export const site = {
   github: "https://github.com/tanayfreakingtripathi",
   year: 2026, // update yearly
   tagline:
-    "Fractional CMO at Linkjuiced. 10+ years leading marketing for Berlin scale-ups: strategy, teams, brand and TV, performance, SEO and CRM, plus the AI tools to move faster.",
+    "I’m Tanay, a fractional CMO in Berlin. For 10+ years I’ve led marketing teams and budgets at companies like Grover, Lingoda and Advocado. I help founders set the strategy, build the team and turn marketing spend into growth.",
 };
 
 export const stats = [
-  { value: "10+ yrs", label: "leading marketing at Berlin scale-ups" },
-  { value: "€1M/mo", label: "largest budget owned, plus €1M/yr in TV" },
+  { value: "10+ yrs", label: "leading marketing at growing companies" },
+  { value: "€1M/mo", label: "largest marketing budget managed" },
   { value: "~40 people", label: "largest team led" },
 ]
 
 export const expertise = [
   {
-    title: "Marketing leadership",
-    body: "Fractional CMO for scale-ups: strategy, budgets, org design and hiring. I’ve built and led teams of up to around 40 people across performance, SEO, content and CRM.",
+    title: "Strategy & leadership",
+    body: "A clear marketing plan tied to your business goals, the right budget split, and a team that knows what to do. I’ve led teams of up to around 40 people.",
   },
   {
-    title: "Brand & TV",
-    body: "€1M/year TV budgets, work with creative agencies, brand-uplift studies with Latana and my own method for linking TV to online performance.",
+    title: "Brand, TV & creative",
+    body: "Campaigns people remember, from the idea to finished TV and video ads with agencies, and proof that they actually move sales.",
   },
   {
-    title: "Performance marketing",
-    body: "Meta, Google, TikTok, LinkedIn and affiliate, with structured creative and hook testing and budgets up to €1M a month.",
+    title: "Paid advertising",
+    body: "Ads on Meta, Google, TikTok and LinkedIn that bring customers at a cost that makes sense, with budgets from small tests to €1M a month.",
   },
   {
-    title: "SEO & content",
-    body: "Led an SEO team and restructured an entire website for search, with SEO built into the product roadmap together with engineering.",
+    title: "Website & SEO",
+    body: "A website that ranks on Google and turns visitors into customers. I’ve led SEO teams and rebuilt whole sites for search.",
   },
   {
-    title: "Measurement & CRM",
-    body: "GDPR-compliant tracking, Segment and Snowflake attribution, incrementality tests, and lifecycle CRM in HubSpot and Klaviyo.",
+    title: "Data you can trust",
+    body: "Tracking and reporting that show what each euro returns, set up cleanly and in line with GDPR.",
   },
   {
     title: "AI & automation",
-    body: "Agentic AI workflows for research, ad copy, content and video, running on my own infrastructure.",
+    body: "Practical AI that saves your team hours each week, from research to ad copy to customer emails.",
+  },
+];
+
+export const audiences = [
+  {
+    title: "Start-ups and scale-ups without a CMO",
+    body: "You’re growing, marketing is spread across a few people or agencies, and nobody owns the whole picture. I step in part-time and take ownership.",
+  },
+  {
+    title: "Teams between leaders",
+    body: "Your head of marketing left or you’re still hiring. I keep things moving as an interim lead and help you find the right permanent hire.",
+  },
+  {
+    title: "Companies that need a reset",
+    body: "Spend is going up but results aren’t. I find out what’s working, cut what isn’t and set up a plan the team can run with.",
   },
 ];
 
